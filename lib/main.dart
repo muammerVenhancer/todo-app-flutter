@@ -1,8 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:todo_app_flutter/home_screen.dart';
+import 'package:provider/provider.dart';
+import 'package:todo_app_flutter/provider/todo_provider.dart';
+import 'package:todo_app_flutter/screens/home_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    MultiProvider(
+      providers: [ChangeNotifierProvider(create: (_) => TodoProvider())],
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
