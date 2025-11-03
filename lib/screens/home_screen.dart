@@ -25,8 +25,14 @@ class _HomeScreenState extends State<HomeScreen> {
             MaterialPageRoute(builder: (context) => const AddTodoScreen()),
           );
         },
-        backgroundColor: Color(0xFFD9D9D9),
+        backgroundColor: Color(0xFFC7C7C7),
         label: const Text('TODO Ekle'),
+        extendedTextStyle: TextStyle(fontSize: 12),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        extendedPadding: const EdgeInsets.symmetric(
+          horizontal: 44,
+          vertical: 10,
+        ),
       ),
     );
   }
